@@ -2,6 +2,36 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### Environment Variables Setup
+
+Create a `.env.local` file in the root directory with the following variables:
+
+```env
+# MSG91 Email API Configuration
+MSG91_API_KEY=your_msg91_auth_key_here
+MSG91_TEMPLATE_ID=your_template_id_here
+
+# Email Configuration
+RECIPIENT_EMAILS=email1@example.com,email2@example.com,email3@example.com
+MSG91_FROM_EMAIL=noreply@yourdomain.com
+```
+
+**Configuration Details:**
+- `MSG91_API_KEY`: Your MSG91 authentication key from the MSG91 dashboard
+- `MSG91_TEMPLATE_ID`: The template ID of your email template in MSG91
+- `RECIPIENT_EMAILS`: Comma-separated list of recipient email addresses (no spaces around commas)
+- `MSG91_FROM_EMAIL`: The verified sender email address in MSG91 (optional, defaults to noreply@promanage.com)
+
+**Email Template Variables:**
+Your MSG91 email template should support these variables:
+- `plan` - Selected pricing plan
+- `email` - User's email address
+- `name` - User's full name (firstName + lastName)
+- `message` - User's message
+- `contact` - User's contact number
+
+### Running the Development Server
+
 First, run the development server:
 
 ```bash
