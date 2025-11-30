@@ -61,7 +61,7 @@ export const aboutContent = {
   badge: "About Us",
   title: "Excellence in Every Project",
   description: [
-    "With years of experience and a team of dedicated professionals, we've helped hundreds of businesses achieve their goals and exceed expectations.",
+    "With years of experience and a team of dedicated professionals, we&apos;ve helped hundreds of businesses achieve their goals and exceed expectations.",
     "Our commitment to quality, innovation, and client satisfaction sets us apart in the professional services industry."
   ],
   features: [

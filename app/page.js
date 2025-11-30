@@ -188,7 +188,7 @@ export default function Home() {
               What Our Clients Say
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Don't just take our word for it - hear from our satisfied clients
+              Don&apos;t just take our word for it - hear from our satisfied clients
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
@@ -203,7 +203,7 @@ export default function Home() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-6 leading-relaxed italic">
-                  "{testimonial.content}"
+                  &quot;{testimonial.content}&quot;
                 </p>
                 <div>
                   <div className="font-bold text-gray-900">{testimonial.name}</div>

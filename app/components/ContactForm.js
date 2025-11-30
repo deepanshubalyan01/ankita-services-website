@@ -116,7 +116,7 @@ export default function ContactForm() {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-            Let's discuss how we can help transform your business
+            Let&apos;s discuss how we can help transform your business
           </p>
         </div>
         <div className="max-w-2xl mx-auto">
